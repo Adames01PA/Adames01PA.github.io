@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yappy Senior | Hecho para ti</title>
+  <meta name="description" content="Sitio institucional de Yappy Senior, una experiencia digital más fácil, clara y segura para adultos mayores en Panamá." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- ===== CSS EXTERNO ===== -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" aria-label="Encabezado principal">
+    <div class="nav-shell">
+      <a href="#inicio" class="brand" aria-label="Yappy Senior inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>yappy <span class="senior-pill">senior</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación de escritorio">
+        <!-- ===== NOSOTROS simplificado (solo Historia) ===== -->
+        <div class="nav-item">
+          <button class="nav-button" type="button" aria-expanded="false">Nosotros <span class="chevron">▾</span></button>
+          <div class="dropdown">
+            <a href="#nosotros">Historia</a>
+          </div>
+        </div>
+
+        <!-- ===== SERVICIOS simplificado (solo Nuestros servicios) ===== -->
+        <div class="nav-item">
+          <button class="nav-button" type="button" aria-expanded="false">Servicios <span class="chevron">▾</span></button>
+          <div class="dropdown">
+            <a href="#servicios">Nuestros servicios</a>
+          </div>
+        </div>
+
+        <!-- ===== MARKETING (aún con subopciones) ===== -->
+        <div class="nav-item">
+          <button class="nav-button" type="button" aria-expanded="false">Marketing <span class="chevron">▾</span></button>
+          <div class="dropdown">
+            <a href="#marketing">Estrategia publicitaria</a>
+            <a href="#afiliacion">Marketing de afiliación</a>
+            <a href="#cupones">Cupones y premiaciones</a>
+            <a href="#habilidades">Colaboración Banco General</a>
+            <a href="#medicion">Medición de aceptación</a>
+          </div>
+        </div>
+
+        <a class="direct-link" href="#faq">FAQ</a>
+
+        <!-- ===== UBICACIÓN simplificado (solo Puntos de atención) ===== -->
+        <div class="nav-item">
+          <button class="nav-button" type="button" aria-expanded="false">Ubicación <span class="chevron">▾</span></button>
+          <div class="dropdown">
+            <a href="#ubicacion">Puntos de atención</a>
+          </div>
+        </div>
+
+        <!-- ===== CONTÁCTANOS redirige a WhatsApp ===== -->
+        <div class="nav-item">
+          <button class="nav-button" type="button" aria-expanded="false">Contáctanos <span class="chevron">▾</span></button>
+          <div class="dropdown">
+            <a href="https://wa.me/50763288353" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="access-btn" type="button" id="accessBtn" aria-expanded="false" aria-controls="accessPanel">♿ <span>Accesibilidad</span></button>
+        <button class="hamburger" type="button" id="hamburger" aria-expanded="false" aria-controls="mobileNav">☰</button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+      <!-- ===== NOSOTROS (solo Historia) ===== -->
+      <div class="nav-item">
+        <button class="nav-button" type="button" aria-expanded="false">Nosotros <span class="chevron">▾</span></button>
+        <div class="dropdown"><a href="#nosotros">Historia</a></div>
+      </div>
+
+      <!-- ===== SERVICIOS (solo Nuestros servicios) ===== -->
+      <div class="nav-item">
+        <button class="nav-button" type="button" aria-expanded="false">Servicios <span class="chevron">▾</span></button>
+        <div class="dropdown"><a href="#servicios">Nuestros servicios</a></div>
+      </div>
+
+      <!-- ===== MARKETING (con subopciones) ===== -->
+      <div class="nav-item">
+        <button class="nav-button" type="button" aria-expanded="false">Marketing <span class="chevron">▾</span></button>
+        <div class="dropdown"><a href="#marketing">Estrategia publicitaria</a><a href="#afiliacion">Marketing de afiliación</a><a href="#cupones">Cupones</a><a href="#habilidades">Habilidades</a><a href="#medicion">Medición</a></div>
+      </div>
+
+      <a class="direct-link" href="#faq">FAQ</a>
+
+      <!-- ===== UBICACIÓN (solo Puntos de atención) ===== -->
+      <div class="nav-item">
+        <button class="nav-button" type="button" aria-expanded="false">Ubicación <span class="chevron">▾</span></button>
+        <div class="dropdown"><a href="#ubicacion">Puntos de atención</a></div>
+      </div>
+
+      <!-- ===== CONTÁCTANOS redirige a WhatsApp ===== -->
+      <div class="nav-item">
+        <button class="nav-button" type="button" aria-expanded="false">Contáctanos <span class="chevron">▾</span></button>
+        <div class="dropdown"><a href="https://wa.me/50763288353" target="_blank" rel="noopener noreferrer">Contáctanos por WhatsApp</a></div>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="access-panel" id="accessPanel" aria-label="Panel de accesibilidad">
+    <h2>Opciones de accesibilidad</h2>
+    <div class="toggle-row"><span>Modo oscuro</span><label class="switch"><input type="checkbox" id="darkToggle"><span class="slider"></span></label></div>
+    <div class="toggle-row"><span>Texto grande</span><label class="switch"><input type="checkbox" id="bigToggle"><span class="slider"></span></label></div>
+    <div class="toggle-row"><span>Alto contraste</span><label class="switch"><input type="checkbox" id="contrastToggle"><span class="slider"></span></label></div>
+    <button class="read-btn" type="button" id="readPage">🔊 Leer esta página</button>
+  </aside>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="badge">💙 Pensado para ti: más simple, más grande y más seguro</span>
+            <h1>Yappy Senior, hecho para ti</h1>
+            <p>Una experiencia más fácil, clara y segura para tu día a día. Tu dinero, en tus manos, a tu manera.</p>
+            <div class="hero-actions">
+              <a href="#contacto" class="btn btn-primary">Comienza Ahora</a>
+              <a href="#faq" class="btn btn-ghost">Ver preguntas frecuentes</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card">
+              <img
+                src="img/inicio/fathers.png"
+                alt="Pantalla de bienvenida de Yappy Senior"
+                class="hero-image">
+            </div>
+          </div>
+        </div>
+        <div class="trust-strip" aria-label="Franja de confianza">
+          <div class="trust-item"><span>🏦</span><div><strong>Respaldo confiable</strong><small>Inspirado en Banco General y su experiencia financiera.</small></div></div>
+          <div class="trust-item"><span>💬</span><div><strong>Ecosistema Yappy</strong><small>Una extensión pensada para adultos mayores.</small></div></div>
+          <div class="trust-item"><span>🔐</span><div><strong>Acceso sencillo</strong><small>Ingreso con cédula o reconocimiento facial.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">📲 Cómo funciona</span>
+          <h2>Seis pasos claros para usar Yappy Senior</h2>
+          <p>Todo está organizado con botones grandes, letras legibles y acciones directas para evitar confusiones.</p>
+        </div>
+
+        <!-- Grid de 6 pasos en 3 columnas -->
+        <div class="pasos-grid">
+          <article class="card step-card"><div class="num">1</div><h3>Descarga Yappy Senior</h3><p>Busca “Yappy Senior” en tu tienda de aplicaciones y descárgala de forma segura.</p></article>
+          <article class="card step-card"><div class="num">2</div><h3>Ingresa de forma fácil</h3><p>Accede con tu cédula o con reconocimiento facial, sin pasos complicados.</p></article>
+          <article class="card step-card"><div class="num">3</div><h3>Descubre tu pantalla principal</h3><p>Encuentra tus acciones importantes desde una pantalla simple y ordenada.</p></article>
+          <article class="card step-card"><div class="num">4</div><h3>Envía o pide dinero</h3><p>Transfiere a familiares, amigos o personas de confianza en pocos toques.</p></article>
+          <article class="card step-card"><div class="num">5</div><h3>Paga servicios y recarga</h3><p>Consulta y paga luz, agua, teléfono, internet o recarga celular desde un solo lugar.</p></article>
+          <article class="card step-card"><div class="num">6</div><h3>Revisa tus movimientos</h3><p>Mira tu actividad de forma fácil, con detalles claros de lo enviado y recibido.</p></article>
+        </div>
+
+        <!-- Banner de pasos (imagen) -->
+        <div style="margin-top: 2.5rem; display: flex; justify-content: center; width: 100%;">
+          <img
+            src="img/publicidad/publi5.png"
+            alt="Pasos para instalar Yappy Senior"
+            style="width: 100%; max-width: 900px; height: auto; display: block; border-radius: 32px; box-shadow: 0 8px 25px rgba(0,0,0,0.15);">
+        </div>
+
+        <div class="tips-row">
+          <div class="tip"><span>🔒</span><span>No compartas tu clave.</span></div>
+          <div class="tip"><span>✅</span><span>Activa tu biometría.</span></div>
+          <div class="tip"><span>🔔</span><span>Revisa tus alertas.</span></div>
+          <div class="tip"><span>👨‍👩‍👧</span><span>Pide ayuda familiar.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== NOSOTROS ===== -->
+    <section class="section alt" id="nosotros">
+      <div class="container">
+        <div class="section-title">
+          <h2>Una propuesta inclusiva para adultos mayores</h2>
+          <p>Yappy Senior busca reducir la brecha digital con una experiencia más humana, simple y segura.</p>
+        </div>
+        <div class="grid three">
+          <article class="card top-blue"><h3>Historia</h3><p>Yappy Senior nace como una extensión inclusiva del ecosistema Yappy de Banco General, pensada para que los adultos mayores de Panamá puedan integrarse al uso de pagos digitales sin sentirse excluidos. La idea surge al observar que muchas personas mayores desean usar herramientas modernas, pero necesitan una interfaz más clara, acompañamiento y mayor seguridad.</p></article>
+          <article class="card top-orange"><h3>Misión</h3><p>Brindar a los adultos mayores panameños una herramienta financiera digital simple, segura y accesible, que les permita pagar, enviar dinero, revisar movimientos y recibir ayuda de manera confiable, manteniendo su autonomía en el día a día.</p></article>
+          <article class="card top-green"><h3>Visión</h3><p>Ser la extensión de referencia dentro del ecosistema Yappy para la atención de adultos mayores en Panamá, promoviendo inclusión financiera, confianza digital y participación activa en los servicios bancarios modernos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== SERVICIOS (imagen) ===== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-title">
+          <h2>Funciones pensadas para la vida diaria</h2>
+          <p>Servicios esenciales organizados con lenguaje claro, ayuda visible y diseño amigable.</p>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center; width: 100%; max-width: 100%; margin: 0 auto;">
+          <img src="img/publicidad/publi4.png" alt="Servicios de Yappy Senior" style="width: 100%; max-width: 900px; height: auto; display: block; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); object-fit: contain;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== MARKETING ===== -->
+    <section class="section" id="marketing">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nuestra estrategia publicitaria</h2>
+          <p>Conoce cómo llegamos a más personas mayores para que descubran lo fácil que es usar Yappy Senior.</p>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center; width: 100%; max-width: 100%; margin: 0 auto;">
+          <img src="img/publicidad/publi1.png" alt="Estrategia de publicidad de Yappy Senior" style="width: 100%; max-width: 900px; height: auto; display: block; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); object-fit: contain;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== AFILIACIÓN ===== -->
+    <section class="section alt" id="afiliacion">
+      <div class="container">
+        <div class="section-title">
+          <h2>Alianzas que acercan el servicio</h2>
+          <p>La adopción se fortalece cuando el usuario encuentra ayuda en lugares que visita con frecuencia.</p>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center; width: 100%; max-width: 100%; margin: 0 auto;">
+          <img src="img/publicidad/publi2.png" alt="Alianzas de Yappy Senior" style="width: 100%; max-width: 900px; height: auto; display: block; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); object-fit: contain;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== CUPONES ===== -->
+    <section class="section" id="cupones">
+      <div class="container">
+        <div class="section-title">
+          <h2>Cupones y premiaciones</h2>
+          <p>Incentivos sencillos para motivar el primer uso y la continuidad.</p>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center; width: 100%; max-width: 100%; margin: 0 auto;">
+          <img src="img/publicidad/publi3.png" alt="Cupones y premiaciones de Yappy Senior" style="width: 100%; max-width: 900px; height: auto; display: block; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); object-fit: contain;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== VIDEO (Habilidades) ===== -->
+    <section class="section alt" id="habilidades">
+      <div class="container">
+        <div class="section-title">
+          <h2>Video</h2>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center; width: 100%; max-width: 100%; margin: 0 auto;">
+          <div style="position: relative; width: 100%; max-width: 900px; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+            <iframe src="https://www.youtube.com/embed/tWxkT3PXF2s?si=c9DzeRIhk427IHDm" title="Video de Yappy Senior" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== MEDICIÓN ===== -->
+    <section class="section" id="medicion">
+      <div class="container">
+        <div class="section-title"><span class="eyebrow">📊 Medición</span><h2>Medición de aceptación</h2><p>La mejora continua se apoya en indicadores simples y útiles.</p></div>
+        <div class="grid four">
+          <article class="card"><div class="num">1</div><h3>Cliente Beta</h3><p>Pruebas iniciales con adultos mayores y familiares.</p><div class="kpi">KPI: usuarios activos beta</div></article>
+          <article class="card"><div class="num">2</div><h3>Encuestas</h3><p>Preguntas cortas para medir claridad, seguridad y satisfacción.</p><div class="kpi">KPI: satisfacción ≥ 85%</div></article>
+          <article class="card"><div class="num">3</div><h3>Análisis Big Data</h3><p>Revisión de uso, funciones más utilizadas y puntos de abandono.</p><div class="kpi">KPI: operaciones completadas</div></article>
+          <article class="card"><div class="num">4</div><h3>Índice NPS</h3><p>Medición de recomendación por parte de usuarios y familiares.</p><div class="kpi">KPI: NPS positivo</div></article>
+        </div>
+        <div class="grid four" style="margin-top:1rem">
+          <article class="card"><h3>Mejora continua</h3><p>Permite corregir pantallas y procesos que generen dudas.</p></article>
+          <article class="card"><h3>Más seguridad</h3><p>Ayuda a identificar miedos, errores frecuentes y necesidades de alerta.</p></article>
+          <article class="card"><h3>Inclusión real</h3><p>Confirma si la solución funciona para usuarios con distintas habilidades digitales.</p></article>
+          <article class="card"><h3>Resultados que importan</h3><p>Evalúa autonomía, confianza y uso real, no solo descargas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section alt" id="faq">
+      <div class="container">
+        <div class="section-title"><span class="eyebrow">❓ FAQ</span><h2>Preguntas frecuentes</h2><p>Respuestas claras para las dudas más comunes.</p></div>
+        <details class="accordion"><summary>¿Necesito una tarjeta física para usar Yappy Senior? <span class="accordion-icon">+</span></summary><div class="accordion-body"><p>No necesariamente. La propuesta está pensada para conectarse al ecosistema financiero del usuario y permitir pagos digitales. Si tienes dudas, puedes solicitar ayuda en el chat o por teléfono.</p></div></details>
+        <details class="accordion"><summary>¿Qué hago si olvidé mi contraseña o clave? <span class="accordion-icon">+</span></summary><div class="accordion-body"><p>Debes usar la opción de recuperación de clave o comunicarte con soporte. Nunca compartas tu clave con terceros y evita aceptar ayuda de personas desconocidas.</p></div></details>
+        <details class="accordion"><summary>¿Mis datos biométricos están seguros? <span class="accordion-icon">+</span></summary><div class="accordion-body"><p>La biometría se plantea como una forma de acceso segura y cómoda. La comunicación debe explicar siempre cómo se protege la información y qué controles tiene el usuario.</p></div></details>
+        <details class="accordion"><summary>¿Dónde puedo recibir ayuda para aprender a usar la app? <span class="accordion-icon">+</span></summary><div class="accordion-body"><p>Puedes recibir orientación por teléfono, chat, sucursales, puntos aliados y capacitaciones presenciales o digitales.</p></div></details>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== UBICACIÓN ===== -->
+    <section class="section" id="ubicacion">
+      <div class="container">
+        <div class="section-title"><span class="eyebrow">📍 Ubicación</span><h2>Encuentra apoyo cerca de ti</h2><p>Consulta la oficina principal y puntos de atención aliados.</p></div>
+        <div class="map-layout">
+          <!-- ===== MAPA ACTUALIZADO CON SUCURSAL LOS ANDES ===== -->
+          <div class="map-box" aria-label="Mapa de Banco General Sucursal Los Andes">
+            <iframe 
+              title="Mapa Banco General Sucursal Los Andes" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade" 
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15759.175349042615!2d-79.527823!3d9.055041!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8faca82a02d13ccf%3A0x679f2c8bbde02dfa!2sBanco%20General%20Sucursal%20Los%20Andes!5e0!3m2!1ses!2spa" 
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="mini-list">
+            <article class="mini-card"><div class="icon-circle">🏦</div><div><h3>Oficina principal</h3><p>Sede de referencia en Ciudad de Panamá para información institucional y orientación.</p></div></article>
+            <article class="mini-card"><div class="icon-circle">💊</div><div><h3>Puntos de atención aliados</h3><p>Farmacias Arrocha y Metro Plus, ademas de centros de salud donde se puede brindar información y apoyo básico.</p></div></article>
+            <article class="mini-card"><div class="icon-circle">📌</div><div><h3>Sucursales Banco General</h3><p>De momento contamos con cede en Los Andes 2, Iglesia del Carmen, Via España, 12 de Octubre y San Miguelito.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVISOR ===== -->
+    <div class="section-divider"><div class="container"><hr></div></div>
+
+    <!-- ===== FORMULARIO DE AFILIACIÓN ===== -->
+    <section class="section alt" id="contacto">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">📝 Afiliación</span>
+          <h2>Únete al programa beta de Yappy Senior</h2>
+          <p>Completa el formulario y sé parte de los primeros en probar Yappy Senior. Te mantendremos informado sobre el lanzamiento y novedades.</p>
+        </div>
+        <div class="contact-layout">
+          <!-- Información de contacto -->
+          <div>
+            <div class="contact-cards">
+              <article class="mini-card"><div class="icon-circle">✉️</div><div><h3>Correo</h3><p>alejandroadames25@yappysenior.com</p></div></article>
+              <article class="mini-card"><div class="icon-circle">☎️</div><div><h3>Teléfono</h3><p>6328-8353</p></div></article>
+              <article class="mini-card"><div class="icon-circle">💬</div><div><h3>WhatsApp</h3><p>Orientación rápida para consultas sencillas.</p></div></article>
+              <article class="mini-card"><div class="icon-circle">🕘</div><div><h3>Horario</h3><p>Lunes a viernes, 8:00 a.m. a 5:00 p.m.</p></div></article>
+            </div>
+            <!-- ===== REDES SOCIALES CON ENLACES REALES ===== -->
+            <div class="social-row" aria-label="Redes sociales">
+              <a href="#contacto" aria-label="Facebook">f</a>
+              <a href="https://www.instagram.com/yappy.seniorpa" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Yappy Senior">◎</a>
+              <a href="#contacto" aria-label="YouTube">▶</a>
+              <a href="#contacto" aria-label="TikTok">♪</a>
+              <a href="https://wa.me/50763288353" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Yappy Senior">☘</a>
+            </div>
+          </div>
+
+          <!-- Formulario de afiliación -->
+          <article class="card form-card">
+            <h3>Registro para el beta</h3>
+            <form id="contactForm">
+              <div class="field">
+                <label for="name">Nombre completo</label>
+                <input id="name" name="name" autocomplete="name" placeholder="Ej: María Gómez" required>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+              </div>
+              <div class="field">
+                <label for="phone">Número de teléfono (WhatsApp)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Ej: 6328-8353" required>
+              </div>
+              <div class="field">
+                <label for="message">¿Por qué quieres unirte a Yappy Senior?</label>
+                <textarea id="message" name="message" placeholder="Cuéntanos qué te motiva a ser parte del programa beta..." required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Afiliarse</button>
+              <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>yappy <span class="senior-pill">senior</span></h3><p>Una experiencia digital más fácil, clara y segura para adultos mayores en Panamá.</p></div>
+        <div><h4>Navegación</h4><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#faq">FAQ</a></div>
+        <div><h4>Beneficios</h4><a href="#como-funciona">Cómo funciona</a><a href="#cupones">Cupones</a><a href="#medicion">Medición</a><a href="#habilidades">Habilidades</a></div>
+        <div><h4>Contacto</h4><a href="#contacto">ayuda@yappysenior.com</a><a href="#contacto">6328-8353</a><a href="#ubicacion">Ciudad de Panamá</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Yappy Senior. Sitio demostrativo institucional.</div>
+    </div>
+  </footer>
+
+  <!-- ===== CHATBOT ===== -->
+  <button class="chat-toggle" type="button" id="chatToggle" aria-label="Abrir chatbot">💬</button>
+  <section class="chat-panel" id="chatPanel" aria-label="Chatbot Yappy Senior">
+    <div class="chat-head">
+      <div><strong>Asistente Yappy Senior</strong><span class="status">● En línea</span></div>
+      <button class="close-chat" type="button" id="closeChat" aria-label="Cerrar chatbot">×</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg bot">¡Hola! Soy el asistente virtual de Yappy Senior 😊 Estoy aquí para ayudarte con tus pagos, tus dudas o para ponerte en contacto con una persona real cuando lo necesites. ¿En qué puedo ayudarte hoy?</div>
+      <div class="quick-replies" id="quickReplies">
+        <button type="button">Olvidé mi clave</button>
+        <button type="button">Hablar con un agente</button>
+        <button type="button">Ver cupones</button>
+        <button type="button">¿Dónde están?</button>
+      </div>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." autocomplete="off" aria-label="Mensaje para el asistente">
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- ===== JAVASCRIPT EXTERNO ===== -->
+  <script src="script.js"></script>
+</body>
+</html>
